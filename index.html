@@ -1,0 +1,935 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <link rel="icon" href="favicon.ico">
+    <title>Dashboard</title>
+    <!-- Fonts CSS -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,700&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Yeseva+One&display=swap" rel="stylesheet">
+    <!--css links-->
+    <link rel="stylesheet" href="./assets/css/all.min.css">
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./assets/css/slick-theme.css">
+    <link rel="stylesheet" href="./assets/css/slick.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/responsive.css">
+
+</head>
+
+<body>
+    <div class="wrapper">
+
+          <!--mobile header-->
+   <!--mobile header-->
+   <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasTwo" aria-labelledby="offcanvasTwoLabel">
+    <div class="offcanvas-header">
+        
+        <button type="button" class="ms-auto btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body responsive-header-body">
+        <div class="off-canvos-navigation">
+           <ul>
+                <li>
+                    <a href="#">
+                        <span class="icon"></span>
+                        <span class="title"></span>
+                    </a>
+                </li>
+                <li class="">
+                    <a href="#">
+                        <span class="icon"><ion-icon name="home-outline" role="img" class="md hydrated"></ion-icon></span>
+                        <span class="title">Dashboard</span>
+                    </a>
+                </li>
+                <li class="">
+                    <a href="   ">
+                        <span class="icon"><ion-icon name="bag-outline" role="img" class="md hydrated"></ion-icon></span>
+                        <span class="title">Product</span>
+                    </a>
+                </li>
+                <li class="">
+                    <a href="#">
+                        <span class="icon"><ion-icon name="cart-outline" role="img" class="md hydrated"></ion-icon></span>
+                        <span class="title">Orders</span>
+                    </a>
+                </li>
+                <li class="">
+                    <a href="#">
+                        <span class="icon"><ion-icon name="people-outline" role="img" class="md hydrated"></ion-icon></span>
+                        <span class="title">Customers</span>
+                    </a>
+                </li>
+
+                <li class="">
+                    <a href="#">
+                        <span class="icon"><ion-icon name="storefront-outline" role="img" class="md hydrated"></ion-icon></span>
+                        <span class="title">Seller</span>
+                    </a>
+                </li>
+                <li class="hovered">
+                    <a href="#">
+                        <span class="icon"><i class="fa-solid fa-chart-line fa-xl pt-2"></i></span>
+                        <span class="title">Analytics</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <span class="icon"><ion-icon name="headset-outline" role="img" class="md hydrated"></ion-icon></span>
+                        <span class="title">Support</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <span class="icon"><ion-icon name="settings-outline" role="img" class="md hydrated"></ion-icon></span>
+                        <span class="title">Setting</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+   
+    </div>
+</div>
+
+        <div class="navigation " id="navigation">
+
+            <ul>
+                <li>
+                    <a href="#">
+                        <span class="icon"></span>
+                        <span class="title"></span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <span class="icon"><ion-icon name="home-outline"></ion-icon></span>
+                        <span class="title">Dashboard</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <span class="icon"><ion-icon name="bag-outline"></ion-icon></span>
+                        <span class="title">Product</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <span class="icon"><ion-icon name="cart-outline"></ion-icon></span>
+                        <span class="title">Orders</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <span class="icon"><ion-icon name="people-outline"></ion-icon></span>
+                        <span class="title">Customers</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <span class="icon"><ion-icon name="storefront-outline"></ion-icon></span>
+                        <span class="title">Seller</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <span class="icon"><i class="fa-solid fa-chart-line fa-xl pt-2"></i></span>
+                        <span class="title">Analytics</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <span class="icon"><ion-icon name="headset-outline"></ion-icon></span>
+                        <span class="title">Support</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <span class="icon"><ion-icon name="settings-outline"></ion-icon></span>
+                        <span class="title">Setting</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <div class="main">
+            <!-- topbar -->
+         
+            <div class="topbar">
+               
+                <!-- sidbar toggle -->
+                <div class="toggle not-on-mob" id="menu">
+                    <ion-icon name="menu-outline"></ion-icon>
+                </div>
+                <button class="btn not-on-desk" data-bs-toggle="offcanvas"
+                data-bs-target="#offcanvasTwo" aria-controls="offcanvasTwo">
+                <img src="assets/images/menu.png" alt="">
+                </button>
+                <!-- topbar_icons -->
+                <div class="topbar_icons">
+                    <div class="iner_icons d-flex justify-content-between align-items-center">
+                        <div class="left-side">
+                            <ul>
+                                <li><a href="#"><i class="fa-solid fa-magnifying-glass"></i></a></li>
+                                <li><a href="#"><i class="fa-light fa-calendar"></i></a></li>
+                                <li><a href="#"><i class="fa-solid fa-bell "></i>
+                                        <span class="badge">3</span></a></li>
+                                <li><a href="#"><i class="fa-regular fa-envelope"></i>
+                                        <span class="badge">60</span></a></li>
+                                <li><a href="#"><img class="mini-img" src="./assets/images/topbar-ing.png" alt=""></a>
+                                </li>
+
+
+                            </ul>
+                        </div>
+                        <div class="right-side">
+
+                            <div class="dropdown d-flex align-items-center">
+                                <div class="user me-3">
+                                    <img src="./assets/images/user.jpg" alt="">
+                                </div>
+                                <div class=" d-flex flex-column">
+                                    <span class="Jay">Jay Hargudson</span>
+                                    <span class="manger">Manager</span>
+                                </div>
+                                <div class="arfdrp">
+                                    <i class="fa-sharp fa-light fa-angle-down"></i>
+                                </div>
+                                <div class="dropdown-content">
+                                    <p>Hello World!</p>
+                                </div>
+                            </div>
+
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- dashboard-main-area -->
+            <div class="dashboard-main">
+                <!-- All time tabs -->
+                <div class="all-time-tabs">
+                    <div class="time-tabs d-flex justify-content-between align-items-center">
+                        <div class="left-tabs">
+                            <nav>
+                                <div class="d-flex align-items-center " id="nav-tab" role="tablist">
+                                    <button class="time-tab active" type="button">All Time</button>
+                                    <button class="time-tab" type="button">12 Months</button>
+                                    <button class="time-tab" type="button">30 Days</button>
+                                    <button class="time-tab" type="button">7 Days</button>
+                                    <button class="time-tab" type="button">24 Hour</button>
+                                </div>
+                        </div>
+                        <div class="right-tabs">
+                            <div class="select-date d-flex justify-content-between align-items-center">
+                                <div class="date-btn">
+                                    <button><i class="fa-regular fa-calendar"></i>Select Dates</button>
+                                </div>
+                                <div class="add-product">
+                                    <button><i class="fa-regular fa-calendar"></i>Add Product</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card box -->
+                <div class="cardbox">
+                    <div class="card">
+
+                        <div class="iconBox">
+                            <img src="./assets/images/circle-icon.png" alt="">
+                        </div>
+                        <div class="">
+                            <div class="carName">Total Revenue</div>
+                            <div class="number">1,540 <span class="badge2">+10%</span></div>
+                        </div>
+
+                    </div>
+
+                    <div class="card">
+                        <div class="iconBox">
+                            <img src="./assets/images/cart-Icon -bagde.png" alt="">
+                        </div>
+                        <div class="">
+                            <div class="carName">Total Sales</div>
+                            <div class="number">31,500 <span class="badge3">+15%</span></div>
+                        </div>
+
+                    </div>
+                    <div class="card">
+                        <div class="iconBox">
+                            <img src="./assets/images/circle-icon.png" alt="">
+                        </div>
+                        <div class="">
+                            <div class="carName">Product SKU</div>
+                            <div class="number">247<span class="badge4">0%</span></div>
+                        </div>
+
+                    </div>
+                    <div class="card">
+                        <div class="iconBox">
+                            <img src="./assets/images/wallet-icon.png" alt="">
+                        </div>
+                        <div class="">
+                            <div class="carName">Balance</div>
+                            <div class="number">$24,500 <span class="badge5">-25%</span></div>
+                        </div>
+
+                    </div>
+                </div>
+                <!-- Chart Section -->
+                <div class="chart-section">
+
+                    <div class="half-per-circle">
+                        <div class="cardHeader p-0">
+                            <div class="sales-loction">
+                                <p>Sales Progress</p>
+                                <p>This Quarter</p>
+                            </div>
+                            <div class="dot">
+                                <i class="fa-solid fa-ellipsis-vertical"></i>
+                            </div>
+                        </div>
+                        <div class="multigraph">
+                            <span class="graph"></span>
+
+                        </div>
+                        <div class="percetge position-relative">
+                            <h3>75.55% <span class="status shiped">+10%</span></h3>
+                        </div>
+                        <div class="half-content">
+                            <p>You succeed earn <span class="bld">$240</span> today, its higher than yesterday</p>
+                        </div>
+                        <div class="revenu-list d-flex justify-content-between">
+                            <div class="revenu">
+                                <div class="target">
+                                    <h5>Target</h5>
+                                    <h3>$20k <i class="fa-solid fa-arrow-down"></i></h3>
+                                </div>
+
+                            </div>
+
+                            <div class="revenu">
+                                <div class="target">
+                                    <h5>Revenue</h5>
+                                    <h3>$16k<i class="fa-solid fa-arrow-down"></i></h3>
+                                </div>
+
+                            </div>
+
+                            <div class="revenu">
+                                <div class="target">
+                                    <h5>Today</h5>
+                                    <h3>$1.5k<i class="fa-solid fa-arrow-down"></i></h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="right-chart">
+                        <img src="./assets/images/chart.png" alt="">
+                    </div>
+                </div>
+
+                <!--order details list -->
+
+                <div class="detail">
+                    <div class="recentOrder">
+                        <div class="cardHeader">
+                            <h3>Top Selling Product</h3>
+                            <button class="fillter-btn"><i class="fa-solid fa-sliders"></i>Filters</button>
+                        </div>
+                        <table class="product-table">
+                            <thead class="top-product">
+                                <tr>
+                                    <td class="d-flex justify-content-between">Product <i
+                                            class="fa-solid fa-chevron-down"></i></td>
+                                    <td class="">Sales <i class="fa-solid fa-chevron-down "></i></td>
+                                    <td class="">Amount <i class="fa-solid fa-chevron-down "></i></td>
+                                    <td>Price</td>
+                                    <td>Status</td>
+                                </tr>
+                            </thead>
+                            <tbody class="product-list">
+                                <tr>
+                                    <td class="prodct">
+                                        <img src="./assets/images/four-pipe.png" alt="">
+                                        <div class="">
+                                            <h5>Handmade Pouch</h5>
+                                            <p>SKU: 302012</p>
+                                        </div>
+                                    </td>
+                                    <td>401</td>
+                                    <td>$84,611</td>
+                                    <td>$121.00</td>
+                                    <td><span class="status low-stock">Low Stock</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="prodct">
+                                        <img src="./assets/images/four-pipe.png" alt="">
+                                        <div class="">
+                                            <h5>Smartwatch E2</h5>
+                                            <p>SKU: 302012</p>
+                                        </div>
+                                    </td>
+                                    <td>301</td>
+                                    <td>$177,000</td>
+                                    <td>$590.00</td>
+                                    <td><span class="status published">Published</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="prodct">
+                                        <img src="./assets/images/four-pipe.png" alt="">
+                                        <div class="">
+                                            <h5>Smartwatch E1</h5>
+                                            <p>SKU: 302012</p>
+                                        </div>
+                                    </td>
+                                    <td>300</td>
+                                    <td>$177,000</td>
+                                    <td>$125.00</td>
+                                    <td><span class="status low-stock">Low Stock</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="prodct">
+                                        <img src="./assets/images/four-pipe.png" alt="">
+                                        <div class="">
+                                            <h5>Headphone G1 Pro</h5>
+                                            <p>SKU: 302012</p>
+                                        </div>
+                                    </td>
+                                    <td>298</td>
+                                    <td>$103,704</td>
+                                    <td>$348.00</td>
+                                    <td><span class="status published">Published</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="prodct">
+                                        <img src="./assets/images/four-pipe.png" alt="">
+                                        <div class="">
+                                            <h5>Iphone X</h5>
+                                            <p>SKU: 302012</p>
+                                        </div>
+                                    </td>
+                                    <td>256</td>
+                                    <td>$150,000</td>
+                                    <td>$607.00</td>
+                                    <td><span class="status published">Published</span></td>
+                                </tr>
+
+
+                            </tbody>
+
+                        </table>
+                        <!-- paginations -->
+                        <div class="paginations d-flex justify-content-between align-items-center">
+                            <div class="left-content">
+                                <p>Showing 1-10 from 100</p>
+                            </div>
+                            <div class="right-content">
+                                <nav aria-label="...">
+                                    <ul class="pagination">
+                                        <li class="page-item disabled">
+                                            <span class="page-link"><i
+                                                    class="fa-regular fa-angle-right fa-flip-horizontal"></i></span>
+                                        </li>
+                                        <li class="page-item"><a class="page-link" href="#">1</a></li>
+                                        <li class="page-item active" aria-current="page">
+                                            <span class="page-link">2</span>
+                                        </li>
+                                        <li class="page-item"><a class="page-link" href="#">3</a></li>
+                                        <li class="page-item"><a class="page-link" href="#">4</a></li>
+                                        <li class="page-item"><a class="page-link" href="#">5</a></li>
+                                        <li class="page-item"><a class="page-link" href="#">6</a></li>
+                                        <li class="page-item"><a class="page-link" href="#">7</a></li>
+                                        <li class="page-item">
+                                            <a class="page-link" href="#"><i class="fa-regular fa-angle-right"></i></a>
+                                        </li>
+                                    </ul>
+                                </nav>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sales Location section -->
+
+                    <div class="newCustomer">
+                        <div class="cardHeader">
+                            <div class="sales-loction">
+                                <p>Sales by Location</p>
+                                <p>Sales performance by location</p>
+                            </div>
+                            <div class="dot">
+                                <i class="fa-solid fa-ellipsis-vertical"></i>
+                            </div>
+                        </div>
+                        <div class="sale-list">
+                            <div class="sales-bottom d-flex justify-content-between align-items-center">
+                                <div class="prodct-Location gap-3 d-flex justify-content-between align-items-center">
+                                    <img src="./assets/images/four-pipe.png" alt="">
+                                    <div class="">
+                                        <h5>United Kingdom</h5>
+                                        <p>340 Sales</p>
+                                    </div>
+                                </div>
+                                <div class="Location-price d-flex justify-content-between">$17,678 <span
+                                        class="badge3">+12%</span></div>
+                            </div>
+                            <div class="sales-bottom d-flex justify-content-between align-items-center">
+                                <div class="prodct-Location gap-3 d-flex justify-content-between align-items-center">
+                                    <img src="./assets/images/four-pipe.png" alt="">
+                                    <div class="">
+                                        <h5>United Kingdom</h5>
+                                        <p>340 Sales</p>
+                                    </div>
+                                </div>
+                                <div class="Location-price d-flex justify-content-between">$17,678 <span
+                                        class="badge3">+12%</span></div>
+                            </div>
+                            <div class="sales-bottom d-flex justify-content-between align-items-center">
+                                <div class="prodct-Location gap-3 d-flex justify-content-between align-items-center">
+                                    <img src="./assets/images/four-pipe.png" alt="">
+                                    <div class="">
+                                        <h5>United Kingdom</h5>
+                                        <p>340 Sales</p>
+                                    </div>
+                                </div>
+                                <div class="Location-price d-flex justify-content-between">$17,678 <span
+                                        class="badge3">+12%</span></div>
+                            </div>
+                            <div class="sales-bottom d-flex justify-content-between align-items-center">
+                                <div class="prodct-Location gap-3 d-flex justify-content-between align-items-center">
+                                    <img src="./assets/images/four-pipe.png" alt="">
+                                    <div class="">
+                                        <h5>United Kingdom</h5>
+                                        <p>340 Sales</p>
+                                    </div>
+                                </div>
+                                <div class="Location-price d-flex justify-content-between">$17,678 <span
+                                        class="badge3">+12%</span></div>
+                            </div>
+                            <div class="sales-bottom d-flex justify-content-between align-items-center">
+                                <div class="prodct-Location gap-3 d-flex justify-content-between align-items-center">
+                                    <img src="./assets/images/four-pipe.png" alt="">
+                                    <div class="">
+                                        <h5>United Kingdom</h5>
+                                        <p>340 Sales</p>
+                                    </div>
+                                </div>
+                                <div class="Location-price d-flex justify-content-between">$17,678 <span
+                                        class="badge3">+12%</span></div>
+                            </div>
+                            <div class="sales-bottom d-flex justify-content-between align-items-center">
+                                <div class="prodct-Location gap-3 d-flex justify-content-between align-items-center">
+                                    <img src="./assets/images/four-pipe.png" alt="">
+                                    <div class="">
+                                        <h5>United Kingdom</h5>
+                                        <p>340 Sales</p>
+                                    </div>
+                                </div>
+                                <div class="Location-price d-flex justify-content-between">$17,678 <span
+                                        class="badge3">+12%</span></div>
+                            </div>
+                            <div class="sales-bottom d-flex justify-content-between align-items-center">
+                                <div class="prodct-Location gap-3 d-flex justify-content-between align-items-center">
+                                    <img src="./assets/images/four-pipe.png" alt="">
+                                    <div class="">
+                                        <h5>United Kingdom</h5>
+                                        <p>340 Sales</p>
+                                    </div>
+                                </div>
+                                <div class="Location-price d-flex justify-content-between">$17,678 <span
+                                        class="badge3">+12%</span></div>
+                            </div>
+                            <div class="sales-bottom d-flex justify-content-between align-items-center">
+                                <div class="prodct-Location gap-3 d-flex justify-content-between align-items-center">
+                                    <img src="./assets/images/four-pipe.png" alt="">
+                                    <div class="">
+                                        <h5>United Kingdom</h5>
+                                        <p>340 Sales</p>
+                                    </div>
+                                </div>
+                                <div class="Location-price d-flex justify-content-between">$17,678 <span
+                                        class="badge3">+12%</span></div>
+                            </div>
+                            <div class="sales-bottom d-flex justify-content-between align-items-center">
+                                <div class="prodct-Location gap-3 d-flex justify-content-between align-items-center">
+                                    <img src="./assets/images/four-pipe.png" alt="">
+                                    <div class="">
+                                        <h5>United Kingdom</h5>
+                                        <p>340 Sales</p>
+                                    </div>
+                                </div>
+                                <div class="Location-price d-flex justify-content-between">$17,678 <span
+                                        class="badge3">+12%</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Order Section -->
+                <div class="recent-order-section d-flex justify-content-between ">
+                    <div class="recentOrder ">
+                        <div class="cardHeader">
+                            <h3>Top Selling Product</h3>
+                            <div class="recent-order-btn">
+                                <button class="fillter-btn"><i class="fa-solid fa-sliders"></i>Filters</button>
+
+                                <button class="see-more">See More</button>
+
+                            </div>
+                        </div>
+                        <table class="product-table">
+                            <thead class="top-product">
+                                <tr>
+                                    <th class="order-checkbox d-block"><input type="checkbox" class="chrk MT-3" name=""
+                                            id="">Order ID</th>
+                                    <th class="d-flex justify-content-between">Product <i
+                                            class="fa-solid fa-chevron-down"></i></th>
+                                    <th>Date</th>
+                                    <th>Customer</th>
+                                    <th class="">Total <i class="fa-solid fa-chevron-down "></i></th>
+                                    <th class="">Payment <i class="fa-solid fa-chevron-down "></i></th>
+                                    <th>Status</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody class="product-list">
+                                <tr>
+                                    <td class="order-checkbox checkbox1 "><input type="checkbox" class="chrk" name=""
+                                            id=""><span class="">#302012</span></td>
+                                    <td class="prodct prodct2">
+                                        <img src="./assets/images/four-pipe.png" alt="">
+                                        <div class="">
+                                            <h5>Handmade Pouch</h5>
+                                            <p>SKU: 302012</p>
+                                        </div>
+                                    </td>
+                                    <td>1 min ago</td>
+                                    <td class="d-block">
+                                        <p><b>John Bushmill</b></p>
+                                        <p>John Bushmill</p>
+                                    </td>
+                                    <td>$121.00</td>
+                                    <td>Mastercard</td>
+                                    <td><span class="status Processing">Processing</span></td>
+                                    <td class="d-flex gap-3"><i class="fa-light fa-eye"></i><i
+                                            class="fa-light fa-pen"></i></td>
+
+
+
+                                </tr>
+                                <tr>
+                                    <td class="order-checkbox checkbox1"><input type="checkbox" class="chrk" name=""
+                                            id=""><span class="">#302012</span></td>
+                                    <td class="prodct prodct2">
+                                        <img src="./assets/images/four-pipe.png" alt="">
+                                        <div class="">
+                                            <h5>Handmade Pouch</h5>
+                                            <p>SKU: 302012</p>
+                                        </div>
+                                    </td>
+                                    <td>1 min ago</td>
+                                    <td class="d-block">
+                                        <p><b>John Bushmill</b></p>
+                                        <p>Johnb@mail.com</p>
+                                    </td>
+                                    <td>$121.00</td>
+                                    <td>Visa</td>
+                                    <td><span class="status Processing">Processing</span></td>
+                                    <td class="d-flex gap-3"><i class="fa-light fa-eye"></i><i
+                                            class="fa-light fa-pen"></i></td>
+
+
+
+                                </tr>
+                                <tr>
+                                    <td class="order-checkbox checkbox1"><input type="checkbox" class="chrk" name=""
+                                            id=""><span class="">#302012</span></td>
+                                    <td class="prodct prodct2">
+                                        <img src="./assets/images/four-pipe.png" alt="">
+                                        <div class="">
+                                            <h5>Handmade Pouch</h5>
+                                            <p>SKU: 302012</p>
+                                        </div>
+                                    </td>
+                                    <td>1 min ago</td>
+                                    <td class="d-block">
+                                        <p><b>John Bushmill</b></p>
+                                        <p>John Bushmill</p>
+                                    </td>
+                                    <td>$121.00</td>
+                                    <td>Transfer</td>
+                                    <td><span class="status shiped">Shiped</span></td>
+                                    <td class="d-flex gap-3"><i class="fa-light fa-eye"></i><i
+                                            class="fa-light fa-pen"></i></td>
+
+
+
+                                </tr>
+                                <tr>
+                                    <td class="order-checkbox checkbox1"><input type="checkbox" class="chrk" name=""
+                                            id=""><span class="">#302012</span></td>
+                                    <td class="prodct prodct2">
+                                        <img src="./assets/images/four-pipe.png" alt="">
+                                        <div class="">
+                                            <h5>Handmade Pouch</h5>
+                                            <p>SKU: 302012</p>
+                                        </div>
+                                    </td>
+                                    <td>1 min ago</td>
+                                    <td class="d-block">
+                                        <p><b>John Bushmill</b></p>
+                                        <p>John Bushmill</p>
+                                    </td>
+                                    <td>$121.00</td>
+                                    <td>Paypall</td>
+                                    <td><span class="status shiped">Shiped</span></td>
+                                    <td class="d-flex gap-3"><i class="fa-light fa-eye"></i><i
+                                            class="fa-light fa-pen"></i></td>
+
+
+
+                                </tr>
+                                <tr>
+                                    <td class="order-checkbox checkbox1"><input type="checkbox" class="chrk" name=""
+                                            id=""><span class="">#302012</span></td>
+                                    <td class="prodct prodct2">
+                                        <img src="./assets/images/four-pipe.png" alt="">
+                                        <div class="">
+                                            <h5>Handmade Pouch</h5>
+                                            <p>SKU: 302012</p>
+                                        </div>
+                                    </td>
+                                    <td>1 min ago</td>
+                                    <td class="d-block">
+                                        <p><b>John Bushmill</b></p>
+                                        <p>John Bushmill</p>
+                                    </td>
+                                    <td>$121.00</td>
+                                    <td>Transfer</td>
+                                    <td><span class="status delivered">Delivered</span></td>
+                                    <td class="d-flex gap-3"><i class="fa-light fa-eye"></i><i
+                                            class="fa-light fa-pen"></i></td>
+
+
+
+                                </tr>
+                                <tr>
+                                    <td class="order-checkbox checkbox1"><input type="checkbox" class="chrk" name=""
+                                            id=""><span class="">#302012</span></td>
+                                    <td class="prodct prodct2">
+                                        <img src="./assets/images/four-pipe.png" alt="">
+                                        <div class="">
+                                            <h5>Handmade Pouch</h5>
+                                            <p>SKU: 302012</p>
+                                        </div>
+                                    </td>
+                                    <td>1 min ago</td>
+                                    <td class="d-block">
+                                        <p><b>John Bushmill</b></p>
+                                        <p>John Bushmill</p>
+                                    </td>
+                                    <td>$121.00</td>
+                                    <td>Transfer</td>
+                                    <td><span class="status cancelled">Cancelled</span></td>
+                                    <td class="d-flex gap-3"><i class="fa-light fa-eye"></i><i
+                                            class="fa-light fa-pen"></i></td>
+
+
+
+                                </tr>
+                                <tr>
+                                    <td class="order-checkbox checkbox1"><input type="checkbox" class="chrk" name=""
+                                            id=""><span class="">#302012</span></td>
+                                    <td class="prodct prodct2">
+                                        <img src="./assets/images/four-pipe.png" alt="">
+                                        <div class="">
+                                            <h5>Handmade Pouch</h5>
+                                            <p>SKU: 302012</p>
+                                        </div>
+                                    </td>
+                                    <td>1 min ago</td>
+                                    <td class="d-block">
+                                        <p><b>John Bushmill</b></p>
+                                        <p>John Bushmill</p>
+                                    </td>
+                                    <td>$121.00</td>
+                                    <td>Mastercard</td>
+                                    <td><span class="status Processing">Processing</span></td>
+                                    <td class="d-flex gap-3"><i class="fa-light fa-eye"></i><i
+                                            class="fa-light fa-pen"></i></td>
+
+
+
+                                </tr>
+                                <tr>
+                                    <td class="order-checkbox checkbox1"><input type="checkbox" class="chrk" name=""
+                                            id=""><span class="">#302012</span></td>
+                                    <td class="prodct prodct2">
+                                        <img src="./assets/images/four-pipe.png" alt="">
+                                        <div class="">
+                                            <h5>Handmade Pouch</h5>
+                                            <p>SKU: 302012</p>
+                                        </div>
+                                    </td>
+                                    <td>1 min ago</td>
+                                    <td class="d-block">
+                                        <p><b>John Bushmill</b></p>
+                                        <p>John Bushmill</p>
+                                    </td>
+                                    <td>$121.00</td>
+                                    <td>Mastercard</td>
+                                    <td><span class="status Processing">Processing</span></td>
+                                    <td class="d-flex gap-3"><i class="fa-light fa-eye"></i><i
+                                            class="fa-light fa-pen"></i></td>
+
+
+
+                                </tr>
+                                <tr>
+                                    <td class="order-checkbox checkbox1"><input type="checkbox" class="chrk" name=""
+                                            id=""><span class="">#302012</span></td>
+                                    <td class="prodct prodct2">
+                                        <img src="./assets/images/four-pipe.png" alt="">
+                                        <div class="">
+                                            <h5>Handmade Pouch</h5>
+                                            <p>SKU: 302012</p>
+                                        </div>
+                                    </td>
+                                    <td>1 min ago</td>
+                                    <td class="d-block">
+                                        <p><b>John Bushmill</b></p>
+                                        <p>Johnb@mail.com</p>
+                                    </td>
+                                    <td>$121.00</td>
+                                    <td>Mastercard</td>
+                                    <td><span class="status Processing">Processing</span></td>
+                                    <td class="d-flex gap-3"><i class="fa-light fa-eye"></i><i
+                                            class="fa-light fa-pen"></i></td>
+
+
+
+                                </tr>
+
+
+                            </tbody>
+                        </table>
+                        <!-- paginations -->
+                        <div class="paginations d-flex justify-content-between align-items-center">
+                            <div class="left-content">
+                                <p>Showing 1-10 from 100</p>
+                            </div>
+                            <div class="right-content">
+                                <nav aria-label="...">
+                                    <ul class="pagination">
+                                        <li class="page-item disabled">
+                                            <span class="page-link"><i
+                                                    class="fa-regular fa-angle-right fa-flip-horizontal"></i></span>
+                                        </li>
+                                        <li class="page-item"><a class="page-link" href="#">1</a></li>
+                                        <li class="page-item active" aria-current="page">
+                                            <span class="page-link">2</span>
+                                        </li>
+                                        <li class="page-item"><a class="page-link" href="#">3</a></li>
+                                        <li class="page-item"><a class="page-link" href="#">4</a></li>
+                                        <li class="page-item"><a class="page-link" href="#">5</a></li>
+                                        <li class="page-item"><a class="page-link" href="#">6</a></li>
+                                        <li class="page-item"><a class="page-link" href="#">7</a></li>
+                                        <li class="page-item">
+                                            <a class="page-link" href="#"><i class="fa-regular fa-angle-right"></i></a>
+                                        </li>
+                                    </ul>
+                                </nav>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+
+    
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/jquery-3.6.3.min.js"></script>
+    <script src="assets/js/main.js"></script>
+
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <script src="https://rawgit.com/kimmobrunfeldt/progressbar.js/1.0.0/dist/progressbar.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        let toggle = document.querySelector('.toggle');
+        let navigation = document.querySelector('.navigation');
+        let main = document.querySelector('.main');
+
+        toggle.onclick = function () {
+            navigation.classList.toggle('active');
+            main.classList.toggle('active');
+        }
+
+        let list = document.querySelectorAll('.navigation li');
+        function activeLink() {
+            list.forEach((item) =>
+                item.classList.remove('hovered'));
+            this.classList.add('hovered');
+        }
+
+        list.forEach((item) =>
+            item.addEventListener('mouseover', activeLink));
+    </script>
+    <script>
+        let bar = new ProgressBar.SemiCircle("#container", {
+            strokeWidth: 12,
+            color: "white",
+            trailColor: "rgba(255,255,255, 0.4)",
+            trailWidth: 12,
+            easing: "easeInOut",
+            duration: 1400,
+            svgStyle: null,
+            text: {
+                value: "",
+                alignToBottom: false,
+                className: "progressbar__label"
+            },
+
+            // Set default step function for all animate calls
+            step: (state, bar) => {
+                bar.path.setAttribute("stroke", state.color);
+                var value = Math.round(bar.value() * 100);
+                if (value === 0) {
+                    bar.setText("");
+                } else {
+                    bar.setText(value);
+                }
+
+                bar.text.style.color = state.color;
+            }
+        });
+        bar.animate(0.2); // Number from 0.0 to 1.0
+    </script>
+
+   
+
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,924 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <link rel="icon" href="favicon.ico">
+    <title>Product List</title>
+    <!-- Fonts CSS -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,700&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Yeseva+One&display=swap" rel="stylesheet">
+    <!--css links-->
+    <link rel="stylesheet" href="./assets/css/all.min.css">
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./assets/css/slick-theme.css">
+    <link rel="stylesheet" href="./assets/css/slick.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/product-list.css">
+    <link rel="stylesheet" href="./assets/css/responsive.css">
+
+</head>
+
+<body>
+    <div class="wrapper">
+
+        <!--mobile header-->
+        <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasTwo" aria-labelledby="offcanvasTwoLabel">
+            <div class="offcanvas-header">
+
+                <button type="button" class="ms-auto btn-close text-reset" data-bs-dismiss="offcanvas"
+                    aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body responsive-header-body">
+                <div class="off-canvos-navigation">
+                    <ul>
+                        <li>
+                            <a href="#">
+                                <span class="icon"></span>
+                                <span class="title"></span>
+                            </a>
+                        </li>
+                        <li class="">
+                            <a href="#">
+                                <span class="icon"><ion-icon name="home-outline" role="img"
+                                        class="md hydrated"></ion-icon></span>
+                                <span class="title">Dashboard</span>
+                            </a>
+                        </li>
+                      <li class="pro active" id="dropdown">
+                                <a id="menu"  href="#">
+                                <span class="icon"><ion-icon name="bag-outline" role="img"
+                                        class="md hydrated"></ion-icon></span>
+                                <span class="title">Product <i class="fas fa-angle-down dropdown" id="trans-icon"></i></span>
+                            </a>
+                        </li>
+                        <ul class="submen mt-0" id="submenu">
+                   
+                            <li ><a class="" href="#"> <span class="icon"><ion-icon name="list-outline"></ion-icon></span>Product List</a></li>
+                            <li><a class="" href="#"> <span class="icon"><ion-icon name="reader-outline"></ion-icon></span>Category</a></li>
+                        </ul>
+                        <li class="">
+                            <a href="#">
+                                <span class="icon"><ion-icon name="cart-outline" role="img"
+                                        class="md hydrated"></ion-icon></span>
+                                <span class="titled-flex justify-content-between">Orders <span class="badge-order">3</span></span>
+                            </a>
+                        </li>
+                        <li class="">
+                            <a href="#">
+                                <span class="icon"><ion-icon name="people-outline" role="img"
+                                        class="md hydrated"></ion-icon></span>
+                                <span class="title">Customers</span>
+                            </a>
+                        </li>
+
+                        <li class="">
+                            <a href="#">
+                                <span class="icon"><ion-icon name="storefront-outline" role="img"
+                                        class="md hydrated"></ion-icon></span>
+                                <span class="title">Seller</span>
+                            </a>
+                        </li>
+                        <li class="hovered">
+                            <a href="#">
+                                <span class="icon"><i class="fa-solid fa-chart-line fa-xl pt-2"></i></span>
+                                <span class="title">Analytics</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <span class="icon"><ion-icon name="headset-outline" role="img"
+                                        class="md hydrated"></ion-icon></span>
+                                <span class="title">Support</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <span class="icon"><ion-icon name="settings-outline" role="img"
+                                        class="md hydrated"></ion-icon></span>
+                                <span class="title">Setting</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="navigation " id="navigation">
+            <ul>
+                <li class="visually-hidden">
+                    <a href="#">
+                        <span class="icon"></span>
+                        <span class="title"></span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <span class="icon"><ion-icon name="home-outline"></ion-icon></span>
+                        <span class="title">Dashboard</span>
+                    </a>
+                </li>
+               
+                 
+                <li class="pro active" id="dropdown">
+                    <a id="menu"  href="#">
+                    <div class="item cursore-pointer">
+                        <span class="icon"><ion-icon name="bag-handle-outline"></ion-icon></span>
+                        <span class="title">Product <i class="fas fa-angle-down dropdown" id="trans-icon"></i></span>
+                    </div>
+                    </a>
+                   
+                </li>
+
+                <ul class="submen mt-0" id="submenu">
+                   
+                    <li ><a class="" href="#"> <span class="icon"><ion-icon name="list-outline"></ion-icon></span>Product List</a></li>
+                    <li><a class="" href="#"> <span class="icon"><ion-icon name="reader-outline"></ion-icon></span>Category</a></li>
+                </ul>
+                <li>
+                    <a href="#">
+                        <span class="icon"><ion-icon name="cart-outline"></ion-icon></span>
+                        <span class="title d-flex justify-content-between">Orders <span class="badge-order">3</span></span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <span class="icon"><ion-icon name="people-outline"></ion-icon></span>
+                        <span class="title">Customers</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <span class="icon"><ion-icon name="storefront-outline"></ion-icon></span>
+                        <span class="title">Seller</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <span class="icon"><i class="fa-solid fa-chart-line fa-xl pt-2"></i></span>
+                        <span class="title">Analytics</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <span class="icon"><ion-icon name="headset-outline"></ion-icon></span>
+                        <span class="title">Support</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <span class="icon"><ion-icon name="settings-outline"></ion-icon></span>
+                        <span class="title">Setting</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <div class="main">
+            <!-- topbar -->
+            <div class="topbar">
+                <!-- sidbar toggle -->
+                <div class="toggle not-on-mob" id="menu">
+                    <ion-icon name="menu-outline"></ion-icon>
+                </div>
+                <button class="btn not-on-desk" data-bs-toggle="offcanvas" data-bs-target="#offcanvasTwo"
+                    aria-controls="offcanvasTwo">
+                    <img src="assets/images/menu.png" alt="">
+                </button>
+                <!-- topbar_icons -->
+                <div class="topbar_icons">
+                    <div class="iner_icons d-flex justify-content-between align-items-center">
+                        <div class="left-side">
+                            <ul>
+                                <li><a href="#"><i class="fa-solid fa-magnifying-glass"></i></a></li>
+                                <li><a href="#"><i class="fa-light fa-calendar"></i></a></li>
+                                <li><a href="#"><i class="fa-solid fa-bell "></i>
+                                        <span class="badge">3</span></a></li>
+                                <li><a href="#"><i class="fa-regular fa-envelope"></i>
+                                        <span class="badge">60</span></a></li>
+                                <li><a href="#"><img class="mini-img" src="./assets/images/topbar-ing.png" alt=""></a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="right-side">
+                            <div class="dropdown d-flex align-items-center">
+                                <div class="user me-3">
+                                    <img src="./assets/images/user.jpg" alt="">
+                                </div>
+                                <div class=" d-flex flex-column">
+                                    <span class="Jay">Jay Hargudson</span>
+                                    <span class="manger">Manager</span>
+                                </div>
+                                <div class="arfdrp">
+                                    <i class="fa-sharp fa-light fa-angle-down"></i>
+                                </div>
+                                <div class="dropdown-content">
+                                    <p>Hello World!</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Product-list-area -->
+            <div class="dashboard-main product-list">
+                <!-- breadcrum and add product section -->
+                <div class="all-time-tabs product-lst1">
+                    <div class="time-tabs d-flex justify-content-between align-items-center">
+                        <div class="left-tabs">
+                            <P>Product</P>
+                            <nav aria-label="breadcrumb">
+                                <ol class="breadcrumb">
+                                    <li class="breadcrumb-item"><a href="#">Dashboard</a></li>
+                                    <li class="breadcrumb-item prdutt active" aria-current="page">Product List</li>
+                                </ol>
+                            </nav>
+                        </div>
+
+                        <div class="right-tabs">
+                            <div class="select-date d-flex justify-content-between align-items-center">
+                                <div class="date-btn export">
+                                    <button><img src="./assets/images/export.png" alt="">Export</button>
+                                </div>
+                                <div class="add-product">
+                                    <button><i class="fa-solid fa-plus"></i>Add Product</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- search bar and  filter section -->
+                <div class="all-time-tabs search-bar">
+                    <div class="time-tabs d-flex justify-content-between align-items-center">
+                        <div class="left-tabs search-b position-relative">
+                            <i class="fa fa-search"></i>
+                            <input type="text" class="form-control" placeholder="Search product. . .">
+                        </div>
+
+                        <div class="right-tabs">
+                            <div class="select-date d-flex justify-content-between align-items-center">
+                                <div class="date-btn dte">
+                                    <button><i class="fa-regular fa-calendar"></i>Select Dates</button>
+                                </div>
+                                <div class="date-btn filter">
+                                    <button><i class="fa-solid fa-sliders"></i>Filter</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product list table Section -->
+                <div class="my-table-wraper">
+                    <table class="my-list-table">
+                        <thead>
+                            <tr>
+                                <th>
+                                    <div class="product-list-check">
+                                        <div>
+                                            <input type="checkbox" class="list-check me-2">
+                                            <span class="pp-product">
+                                                Product
+                                            </span>
+
+                                        </div>
+                                        <img src="assets/images/list-downe.png" alt="">
+                                    </div>
+                                </th>
+                                <th>
+                                    SKU
+                                </th>
+                                <th>
+                                    Category
+                                </th>
+                                <th>
+                                    <div class="product-list-check">
+                                        <div>
+                                            <span class="pp-product">
+                                                Stock
+                                            </span>
+                                        </div>
+                                        <img src="assets/images/list-downe.png" alt="">
+                                    </div>
+                                </th>
+                                <th>
+                                    <div class="product-list-check">
+                                        <div>
+                                            <span class="pp-product">
+                                                Price
+                                            </span>
+                                        </div>
+                                        <img src="assets/images/list-downe.png" alt="">
+                                    </div>
+                                </th>
+                                <th>
+                                    <div class="product-list-check">
+                                        <div>
+                                            <span class="pp-product">
+                                                Status
+                                            </span>
+                                        </div>
+                                        <img src="assets/images/list-downe.png" alt="">
+                                    </div>
+                                </th>
+                                <th>
+                                    <div class="product-list-check">
+                                        <div>
+                                            <span class="pp-product">
+                                                <div class="product-list-check">
+                                                    <div>
+                                                        <span class="pp-product">
+                                                            Added
+                                                        </span>
+                                                    </div>
+                                                    <img src="assets/images/list-downe.png" alt="">
+                                                </div>
+                                            </span>
+                                        </div>
+                                        <img src="assets/images/list-downe.png" alt="">
+                                    </div>
+                                </th>
+                                <th>
+                                    Action
+                                </th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <div class="product-list-check">
+                                        <div class="all-center-inner-flex">
+                                            <input type="checkbox" class="list-check">
+                                            <img src="assets/images/fourpipes.png" alt="">
+                                            <div>
+                                                <h5 class="m-0 p-0 handmade">Handmade Pouch</h5>
+                                                <p class="m-0 p-0 inner-sec-text">3 Variants</p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </td>
+                                <td>
+                                    302011
+                                </td>
+                                <td>
+                                    Bag & Pouch
+                                </td>
+                                <td>
+                                    10
+                                </td>
+                                <td>
+                                    $12.00
+                                </td>
+                                <td>
+                                    <span class="low-stock-button">
+                                        Low Stock
+                                    </span>
+                                </td>
+                                <td>
+                                    29 Dec 2022
+                                </td>
+                                <td>
+                                    <div class="action-flex">
+                                        <button class="action-button btn">
+                                            <img src="assets/images/eye.png" alt="">
+                                        </button>
+                                        <button class="action-button btn">
+                                            <img src="assets/images/pen.png" alt="">
+                                        </button>
+                                        <button class="action-button btn">
+                                            <img src="assets/images/trash.png" alt="">
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="product-list-check">
+                                        <div class="all-center-inner-flex">
+                                            <input type="checkbox" class="list-check">
+                                            <img src="assets/images/fourpipes.png" alt="">
+                                            <div>
+                                                <h5 class="m-0 p-0 handmade">Handmade Pouch</h5>
+                                                <p class="m-0 p-0 inner-sec-text">3 Variants</p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </td>
+                                <td>
+                                    302011
+                                </td>
+                                <td>
+                                    Bag & Pouch
+                                </td>
+                                <td>
+                                    10
+                                </td>
+                                <td>
+                                    $12.00
+                                </td>
+                                <td>
+                                    <span class="low-stock-button">
+                                        Low Stock
+                                    </span>
+                                </td>
+                                <td>
+                                    29 Dec 2022
+                                </td>
+                                <td>
+                                    <div class="action-flex">
+                                        <button class="action-button btn">
+                                            <img src="assets/images/eye.png" alt="">
+                                        </button>
+                                        <button class="action-button btn">
+                                            <img src="assets/images/pen.png" alt="">
+                                        </button>
+                                        <button class="action-button btn">
+                                            <img src="assets/images/trash.png" alt="">
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="product-list-check">
+                                        <div class="all-center-inner-flex">
+                                            <input type="checkbox" class="list-check">
+                                            <img src="assets/images/fourpipes.png" alt="">
+                                            <div>
+                                                <h5 class="m-0 p-0 handmade">Handmade Pouch</h5>
+                                                <p class="m-0 p-0 inner-sec-text">3 Variants</p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </td>
+                                <td>
+                                    302011
+                                </td>
+                                <td>
+                                    Bag & Pouch
+                                </td>
+                                <td>
+                                    10
+                                </td>
+                                <td>
+                                    $12.00
+                                </td>
+                                <td>
+                                    <span class="draft-button">
+                                        Draft
+                                    </span>
+                                </td>
+                                <td>
+                                    29 Dec 2022
+                                </td>
+                                <td>
+                                    <div class="action-flex">
+                                        <button class="action-button btn">
+                                            <img src="assets/images/eye.png" alt="">
+                                        </button>
+                                        <button class="action-button btn">
+                                            <img src="assets/images/pen.png" alt="">
+                                        </button>
+                                        <button class="action-button btn">
+                                            <img src="assets/images/trash.png" alt="">
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="product-list-check">
+                                        <div class="all-center-inner-flex">
+                                            <input type="checkbox" class="list-check">
+                                            <img src="assets/images/fourpipes.png" alt="">
+                                            <div>
+                                                <h5 class="m-0 p-0 handmade">Handmade Pouch</h5>
+                                                <p class="m-0 p-0 inner-sec-text">3 Variants</p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </td>
+                                <td>
+                                    302011
+                                </td>
+                                <td>
+                                    Bag & Pouch
+                                </td>
+                                <td>
+                                    10
+                                </td>
+                                <td>
+                                    $12.00
+                                </td>
+                                <td>
+                                    <span class="low-stock-button">
+                                        Low Stock
+                                    </span>
+                                </td>
+                                <td>
+                                    29 Dec 2022
+                                </td>
+                                <td>
+                                    <div class="action-flex">
+                                        <button class="action-button btn">
+                                            <img src="assets/images/eye.png" alt="">
+                                        </button>
+                                        <button class="action-button btn">
+                                            <img src="assets/images/pen.png" alt="">
+                                        </button>
+                                        <button class="action-button btn">
+                                            <img src="assets/images/trash.png" alt="">
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="product-list-check">
+                                        <div class="all-center-inner-flex">
+                                            <input type="checkbox" class="list-check">
+                                            <img src="assets/images/fourpipes.png" alt="">
+                                            <div>
+                                                <h5 class="m-0 p-0 handmade">Handmade Pouch</h5>
+                                                <p class="m-0 p-0 inner-sec-text">3 Variants</p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </td>
+                                <td>
+                                    302011
+                                </td>
+                                <td>
+                                    Bag & Pouch
+                                </td>
+                                <td>
+                                    10
+                                </td>
+                                <td>
+                                    $12.00
+                                </td>
+                                <td>
+                                    <span class="low-stock-button">
+                                        Low Stock
+                                    </span>
+                                </td>
+                                <td>
+                                    29 Dec 2022
+                                </td>
+                                <td>
+                                    <div class="action-flex">
+                                        <button class="action-button btn">
+                                            <img src="assets/images/eye.png" alt="">
+                                        </button>
+                                        <button class="action-button btn">
+                                            <img src="assets/images/pen.png" alt="">
+                                        </button>
+                                        <button class="action-button btn">
+                                            <img src="assets/images/trash.png" alt="">
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="product-list-check">
+                                        <div class="all-center-inner-flex">
+                                            <input type="checkbox" class="list-check">
+                                            <img src="assets/images/fourpipes.png" alt="">
+                                            <div>
+                                                <h5 class="m-0 p-0 handmade">Handmade Pouch</h5>
+                                                <p class="m-0 p-0 inner-sec-text">3 Variants</p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </td>
+                                <td>
+                                    302011
+                                </td>
+                                <td>
+                                    Bag & Pouch
+                                </td>
+                                <td>
+                                    10
+                                </td>
+                                <td>
+                                    $12.00
+                                </td>
+                                <td>
+                                    <span class="low-stock-button">
+                                        Low Stock
+                                    </span>
+                                </td>
+                                <td>
+                                    29 Dec 2022
+                                </td>
+                                <td>
+                                    <div class="action-flex">
+                                        <button class="action-button btn">
+                                            <img src="assets/images/eye.png" alt="">
+                                        </button>
+                                        <button class="action-button btn">
+                                            <img src="assets/images/pen.png" alt="">
+                                        </button>
+                                        <button class="action-button btn">
+                                            <img src="assets/images/trash.png" alt="">
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="product-list-check">
+                                        <div class="all-center-inner-flex">
+                                            <input type="checkbox" class="list-check">
+                                            <img src="assets/images/fourpipes.png" alt="">
+                                            <div>
+                                                <h5 class="m-0 p-0 handmade">Handmade Pouch</h5>
+                                                <p class="m-0 p-0 inner-sec-text">3 Variants</p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </td>
+                                <td>
+                                    302011
+                                </td>
+                                <td>
+                                    Bag & Pouch
+                                </td>
+                                <td>
+                                    10
+                                </td>
+                                <td>
+                                    $12.00
+                                </td>
+                                <td>
+                                    <span class="low-stock-button">
+                                        Low Stock
+                                    </span>
+                                </td>
+                                <td>
+                                    29 Dec 2022
+                                </td>
+                                <td>
+                                    <div class="action-flex">
+                                        <button class="action-button btn">
+                                            <img src="assets/images/eye.png" alt="">
+                                        </button>
+                                        <button class="action-button btn">
+                                            <img src="assets/images/pen.png" alt="">
+                                        </button>
+                                        <button class="action-button btn">
+                                            <img src="assets/images/trash.png" alt="">
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="product-list-check">
+                                        <div class="all-center-inner-flex">
+                                            <input type="checkbox" class="list-check">
+                                            <img src="assets/images/fourpipes.png" alt="">
+                                            <div>
+                                                <h5 class="m-0 p-0 handmade">Handmade Pouch</h5>
+                                                <p class="m-0 p-0 inner-sec-text">3 Variants</p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </td>
+                                <td>
+                                    302011
+                                </td>
+                                <td>
+                                    Bag & Pouch
+                                </td>
+                                <td>
+                                    10
+                                </td>
+                                <td>
+                                    $12.00
+                                </td>
+                                <td>
+                                    <span class="low-stock-button">
+                                        Low Stock
+                                    </span>
+                                </td>
+                                <td>
+                                    29 Dec 2022
+                                </td>
+                                <td>
+                                    <div class="action-flex">
+                                        <button class="action-button btn">
+                                            <img src="assets/images/eye.png" alt="">
+                                        </button>
+                                        <button class="action-button btn">
+                                            <img src="assets/images/pen.png" alt="">
+                                        </button>
+                                        <button class="action-button btn">
+                                            <img src="assets/images/trash.png" alt="">
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="product-list-check">
+                                        <div class="all-center-inner-flex">
+                                            <input type="checkbox" class="list-check">
+                                            <img src="assets/images/fourpipes.png" alt="">
+                                            <div>
+                                                <h5 class="m-0 p-0 handmade">Handmade Pouch</h5>
+                                                <p class="m-0 p-0 inner-sec-text">3 Variants</p>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </td>
+                                <td>
+                                    302011
+                                </td>
+                                <td>
+                                    Bag & Pouch
+                                </td>
+                                <td>
+                                    10
+                                </td>
+                                <td>
+                                    $12.00
+                                </td>
+                                <td>
+                                    <span class="low-stock-button">
+                                        Low Stock
+                                    </span>
+                                </td>
+                                <td>
+                                    29 Dec 2022
+                                </td>
+                                <td>
+                                    <div class="action-flex">
+                                        <button class="action-button btn">
+                                            <img src="assets/images/eye.png" alt="">
+                                        </button>
+                                        <button class="action-button btn">
+                                            <img src="assets/images/pen.png" alt="">
+                                        </button>
+                                        <button class="action-button btn">
+                                            <img src="assets/images/trash.png" alt="">
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <div class="paginations d-flex justify-content-between align-items-center">
+                        <div class="left-content">
+                            <p>Showing 1-10 from 100</p>
+                        </div>
+                        <div class="right-content">
+                            <nav aria-label="...">
+                                <ul class="pagination">
+                                    <li class="page-item disabled">
+                                        <span class="page-link"><i
+                                                class="fa-regular fa-angle-right fa-flip-horizontal"></i></span>
+                                    </li>
+                                    <li class="page-item"><a class="page-link" href="#">1</a></li>
+                                    <li class="page-item active" aria-current="page">
+                                        <span class="page-link">2</span>
+                                    </li>
+                                    <li class="page-item"><a class="page-link" href="#">3</a></li>
+                                    <li class="page-item"><a class="page-link" href="#">4</a></li>
+                                    <li class="page-item"><a class="page-link" href="#">5</a></li>
+                                    <li class="page-item"><a class="page-link" href="#">6</a></li>
+                                    <li class="page-item"><a class="page-link" href="#">7</a></li>
+                                    <li class="page-item">
+                                        <a class="page-link" href="#"><i class="fa-regular fa-angle-right"></i></a>
+                                    </li>
+                                </ul>
+                            </nav>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+
+            </div>
+
+        </div>
+    </div>
+
+
+
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/jquery-3.6.3.min.js"></script>
+    <script src="assets/js/main.js"></script>
+
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <script src="https://rawgit.com/kimmobrunfeldt/progressbar.js/1.0.0/dist/progressbar.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        let toggle = document.querySelector('.toggle');
+        let navigation = document.querySelector('.navigation');
+        let main = document.querySelector('.main');
+
+        toggle.onclick = function () {
+            navigation.classList.toggle('active');
+            main.classList.toggle('active');
+        }
+
+        let list = document.querySelectorAll('.navigation li');
+        function activeLink() {
+            list.forEach((item) =>
+                item.classList.remove('hovered'));
+            this.classList.add('hovered');
+        }
+
+        let list2 = document.querySelectorAll('.navigation pro');
+        function activeLink() {
+            list.forEach((item) =>
+                item.classList.add('hovered2'));
+           
+        }
+
+        list.forEach((item) =>
+            item.addEventListener('mouseover', activeLink));
+    </script>
+    <script>
+        let bar = new ProgressBar.SemiCircle("#container", {
+            strokeWidth: 12,
+            color: "white",
+            trailColor: "rgba(255,255,255, 0.4)",
+            trailWidth: 12,
+            easing: "easeInOut",
+            duration: 1400,
+            svgStyle: null,
+            text: {
+                value: "",
+                alignToBottom: false,
+                className: "progressbar__label"
+            },
+
+            // Set default step function for all animate calls
+            step: (state, bar) => {
+                bar.path.setAttribute("stroke", state.color);
+                var value = Math.round(bar.value() * 100);
+                if (value === 0) {
+                    bar.setText("");
+                } else {
+                    bar.setText(value);
+                }
+
+                bar.text.style.color = state.color;
+            }
+        });
+        bar.animate(0.2); 
+    </script>
+    <script>
+
+        document.addEventListener("DOMContentLoaded", function () {
+            var dropdown = document.getElementById("dropdown");
+            var submenu = document.getElementById("submenu");
+            var innerIcon = document.getElementById("trans-icon");
+
+            dropdown.addEventListener("click", function () {
+                submenu.classList.toggle("dropOn");
+                innerIcon.classList.toggle("noRotate");
+            });
+        });
+
+
+
+$(function(){
+    $(".pro").bind("click", function(){
+        $(this).addClass("clicked");
+        $(pro).removeClass("clicking");
+    });
+});
+    </script>
+
+</body>
+
+</html>
